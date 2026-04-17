@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">ポモドーロタイマー</h1>
+        <div class="timer-section">
+            <div class="progress-ring">
+                <svg class="progress-ring-svg" width="180" height="180">
+                    <circle class="progress-ring-bg" cx="90" cy="90" r="80" />
+                    <circle class="progress-ring-bar" cx="90" cy="90" r="80" />
+                </svg>
+                <div class="timer-label">
+                    <span id="timer-state">作業中</span>
+                    <div id="timer-display">25:00</div>
+                </div>
+            </div>
+            <div class="button-row">
+                <button id="start-btn" class="primary">開始</button>
+                <button id="reset-btn" class="secondary">リセット</button>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/timer.js"></script>
+</body>
+</html>

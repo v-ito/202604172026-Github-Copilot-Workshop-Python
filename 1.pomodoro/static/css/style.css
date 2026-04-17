@@ -1,0 +1,122 @@
+body {
+    background: linear-gradient(180deg, #7b6eea 0%, #a7a6f6 100%);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', 'Meiryo', sans-serif;
+}
+
+.container {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(123, 110, 234, 0.15);
+    width: 340px;
+    margin: 40px auto;
+    padding: 32px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 24px;
+    letter-spacing: 0.05em;
+}
+
+.timer-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.progress-ring {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin-bottom: 16px;
+}
+
+.progress-ring-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.progress-ring-bg {
+    fill: none;
+    stroke: #f0f0f5;
+    stroke-width: 14;
+}
+
+.progress-ring-bar {
+    fill: none;
+    stroke: #7b6eea;
+    stroke-width: 14;
+    stroke-linecap: round;
+    stroke-dasharray: 502;
+    stroke-dashoffset: 0;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+    transition: stroke-dashoffset 0.5s linear;
+}
+
+.timer-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#timer-state {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+#timer-display {
+    font-size: 2.6rem;
+    font-weight: bold;
+    color: #222;
+    letter-spacing: 0.05em;
+}
+
+.button-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+button {
+    font-size: 1rem;
+    padding: 8px 28px;
+    border-radius: 24px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.2s;
+}
+
+button.primary {
+    background: linear-gradient(90deg, #7b6eea 0%, #a7a6f6 100%);
+    color: #fff;
+    font-weight: bold;
+}
+
+button.primary:hover {
+    background: #7b6eea;
+}
+
+button.secondary {
+    background: #fff;
+    color: #7b6eea;
+    border: 2px solid #a7a6f6;
+    font-weight: bold;
+}
+
+button.secondary:hover {
+    background: #f0f0f5;
+}
